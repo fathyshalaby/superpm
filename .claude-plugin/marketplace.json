@@ -1,0 +1,12 @@
+{
+  "name": "specky-superpm",
+  "owner": { "name": "Specky" },
+  "metadata": { "description": "Install SuperPM by Specky." },
+  "plugins": [
+    {
+      "name": "superpm",
+      "source": "./",
+      "description": "A PM inbox and evidence-backed decision review for product teams."
+    }
+  ]
+}

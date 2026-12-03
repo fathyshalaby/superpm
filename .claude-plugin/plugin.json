@@ -1,0 +1,10 @@
+{
+  "name": "superpm",
+  "displayName": "SuperPM",
+  "version": "0.1.0",
+  "description": "Review your PM inbox, assess feature requests, and recall product decisions.",
+  "author": { "name": "Specky" },
+  "homepage": "https://github.com/fathyshalaby/superpm",
+  "repository": "https://github.com/fathyshalaby/superpm",
+  "icon": "./.claude-plugin/icon.png"
+}

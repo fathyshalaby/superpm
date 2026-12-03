@@ -1,0 +1,16 @@
+{
+  "name": "@fathyshalaby/superpm",
+  "version": "0.1.0",
+  "description": "A PM inbox and evidence-backed decision review for coding agents and chat assistants.",
+  "files": ["skills/superpm/SKILL.md"],
+  "exports": {
+    "./skill": "./skills/superpm/SKILL.md"
+  },
+  "keywords": ["agent-skills", "product-management", "claude", "codex"],
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fathyshalaby/superpm.git"
+  },
+  "publishConfig": { "access": "public" }
+}
