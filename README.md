@@ -24,7 +24,7 @@ npx skills add fathyshalaby/superpm --skill superpm
 Install the files from the GitHub release tag with npm. The package has no runtime dependencies or install scripts. Use the Skills CLI above to register the skill with your assistant.
 
 ```sh
-npm install github:fathyshalaby/superpm#v0.1.0
+npm install github:fathyshalaby/superpm#v0.1.1
 ```
 
 ### Claude chat and ChatGPT
