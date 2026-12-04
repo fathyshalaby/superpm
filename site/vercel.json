@@ -1,0 +1,1 @@
+{"headers":[{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Content-Security-Policy","value":"default-src 'self'; img-src 'self' https://www.specky.space; media-src https://www.specky.space; frame-ancestors 'none'; form-action 'none'; base-uri 'none'; object-src 'none'"}]}]}
