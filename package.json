@@ -1,13 +1,13 @@
 {
-  "name": "@fathyshalaby/superpm",
-  "version": "0.1.1",
-  "description": "A PM inbox and evidence-backed decision review for coding agents and chat assistants.",
-  "files": ["skills/superpm/SKILL.md"],
+  "name": "@fathyshalaby/pm-inbox",
+  "version": "0.2.0",
+  "description": "PM Inbox by Specky: a prioritized product inbox and evidence-backed decision review for coding agents and chat assistants.",
+  "files": ["skills/pm-inbox/SKILL.md"],
   "exports": {
-    "./skill": "./skills/superpm/SKILL.md"
+    "./skill": "./skills/pm-inbox/SKILL.md"
   },
-  "keywords": ["agent-skills", "product-management", "claude", "codex"],
-  "license": "SEE LICENSE IN LICENSE",
+  "keywords": ["agent-skills", "product-management", "pm-inbox", "claude", "codex"],
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/fathyshalaby/superpm.git"

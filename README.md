@@ -1,46 +1,49 @@
-# SuperPM by Specky
+# PM Inbox by Specky
 
-Get a PM inbox from the work apps you already use. Review a feature request with cited customer evidence, competing priorities, and a clear recommendation. Start from the work apps already connected to your assistant or paste the notes you want it to review.
+A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, tickets, and customer notes behind it.
+
+Works in Claude Code, Claude, ChatGPT, Codex, and other assistants that support skills. No account needed.
 
 ## Install
 
 ### Claude Code
 
-Run these commands inside Claude Code.
+Run these commands inside Claude Code:
 
 ```text
 /plugin marketplace add fathyshalaby/superpm
-/plugin install superpm@specky-superpm
+/plugin install pm-inbox@specky
 ```
 
-You can also install the skill with the Skills CLI for Claude Code, Codex, or another supported editor.
+Or install the skill with the Skills CLI for Claude Code, Codex, or another supported editor:
 
 ```sh
-npx skills add fathyshalaby/superpm --skill superpm
+npx skills add fathyshalaby/superpm --skill pm-inbox
 ```
 
-### npm
+### Claude and ChatGPT
 
-Install the files from the GitHub release tag with npm. The package has no runtime dependencies or install scripts. Use the Skills CLI above to register the skill with your assistant.
+Download `pm-inbox-skill.zip` from [Releases](https://github.com/fathyshalaby/superpm/releases/latest).
 
-```sh
-npm install github:fathyshalaby/superpm#v0.1.1
-```
+- **Claude:** go to **Customize → Skills** and upload the ZIP.
+- **ChatGPT:** in a workspace with skill uploads, add it from your skills settings.
 
-### Claude chat and ChatGPT
-
-Download `superpm-skill.zip` from [Releases](https://github.com/fathyshalaby/superpm/releases/latest). In Claude, go to **Customize → Skills** and upload the ZIP. In an eligible ChatGPT workspace, go to **Plugins → Skills → Add → Upload from your computer**. If your account has access to a chat but lacks skill uploads, paste the contents of [SKILL.md](skills/superpm/SKILL.md) into a chat to try the workflow.
+If your account can't upload skills, paste the contents of [SKILL.md](skills/pm-inbox/SKILL.md) into a chat to try the workflow.
 
 ## Try it
 
-- “What needs my attention before today’s billing launch review?”
-- “Should we build bulk CSV export this quarter? Count distinct customer accounts, check our current commitments, and show me what would change your recommendation.”
-- “Why did we defer bulk export last quarter? Find the original decision and show me what has changed.”
+- "What needs my attention before today's billing launch review?"
+- "Should we build bulk CSV export this quarter? Count distinct customer accounts, check our current commitments, and show me what would change your recommendation."
+- "Why did we defer bulk export last quarter? Find the original decision and show me what has changed."
 
-## Keep a decision in Specky
+## Keep decisions in Specky
 
-You can use the inbox and decision review before connecting Specky. To keep an approved decision and its evidence for the next conversation, [connect your Specky workspace](https://www.specky.space/for-agents/providers). Sign in, authorize your workspace, then return to the chat to review and save the record. Writes follow your Specky plan and workspace permissions.
+The inbox and decision review work without Specky. A chat forgets between conversations, though. To keep an approved decision, its evidence, and when to revisit it, [connect your Specky workspace](https://www.specky.space/for-agents/providers), then return to the chat to save the record. Nothing is saved without your approval, and writes follow your Specky plan and workspace permissions.
 
 ## Data handling
 
-SuperPM uses work-app access already authorized in your assistant and the notes you give it. Evidence may include work contact names and messages. The skill has no separate data store or background process. If you connect Specky and approve a save, the chosen content goes to your Specky workspace under [Specky’s privacy policy](https://www.specky.space/privacy). The skill keeps evidence and customer data out of signup links.
+The skill uses the work-app access you have already authorized in your assistant, plus any notes you give it. Evidence may include work contact names and messages. The skill has no data store or background process of its own. If you connect Specky and approve a save, only the content you chose goes to your Specky workspace, under [Specky's privacy policy](https://www.specky.space/privacy). The skill keeps evidence and customer data out of setup links.
+
+## License
+
+[MIT](LICENSE)
