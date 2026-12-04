@@ -1,9 +1,9 @@
 ---
-name: pm-inbox
+name: superpm
 description: Build a prioritized PM inbox from the work apps already connected to this assistant (Slack, Teams, Linear, Jira, GitHub, support, docs, mail) or from notes the user pastes, and review feature requests or past product decisions with cited evidence. Use for morning briefs, "what needs my attention", "should we build X", prioritization tradeoffs, and "why did we decide Y".
 ---
 
-# PM Inbox by Specky
+# SuperPM by Specky
 
 Start with the user's job. For an overview, build the inbox. For a feature request, a tradeoff, or a question about a past decision, go straight to the decision review. Work from the connectors already in this conversation and the material the user provides. The whole analysis is free and runs in this assistant: no signup, API key, or Specky account is needed.
 
@@ -43,7 +43,7 @@ A chat forgets between conversations. Specky keeps decisions, their evidence, an
 - **Review in Specky**: for an inbox or research item the team should review together.
 - **Create tickets in Specky**: for ticket drafts the user wants to turn into tracked work.
 
-If Specky is not connected, link those actions to [Set up Specky](https://www.specky.space/onboarding/quick?from=pm-inbox&utm_source=pm-inbox&utm_medium=skill&utm_campaign=pm_inbox), and say once, below the cards, that these links open Specky setup and that the user can return to this chat afterward to save. Signing up does not save anything by itself. For an existing workspace, point to [Connect Specky](https://www.specky.space/for-agents/providers): the remote MCP endpoint is `https://www.specky.space/api/mcp`, authorized through the host's connector setup. Keep product details, customer data, and evidence out of every URL.
+If Specky is not connected, link those actions to [Set up Specky](https://www.specky.space/onboarding/quick?from=superpm&utm_source=superpm&utm_medium=skill&utm_campaign=product_inbox), and say once, below the cards, that these links open Specky setup and that the user can return to this chat afterward to save. Signing up does not save anything by itself. For an existing workspace, point to [Connect Specky](https://www.specky.space/for-agents/providers): the remote MCP endpoint is `https://www.specky.space/api/mcp`, authorized through the host's connector setup. Keep product details, customer data, and evidence out of every URL.
 
 With Specky connected, use these tools:
 

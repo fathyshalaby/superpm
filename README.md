@@ -1,6 +1,6 @@
-# PM Inbox by Specky
+# SuperPM by Specky
 
-A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, tickets, and customer notes behind it.
+[superpm.specky.space](https://superpm.specky.space) · A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, tickets, and customer notes behind it.
 
 Works in Claude Code, Claude, ChatGPT, Codex, and other assistants that support skills. No account needed.
 
@@ -12,23 +12,23 @@ Run these commands inside Claude Code:
 
 ```text
 /plugin marketplace add fathyshalaby/superpm
-/plugin install pm-inbox@specky
+/plugin install superpm@specky-superpm
 ```
 
 Or install the skill with the Skills CLI for Claude Code, Codex, or another supported editor:
 
 ```sh
-npx skills add fathyshalaby/superpm --skill pm-inbox
+npx skills add fathyshalaby/superpm --skill superpm
 ```
 
 ### Claude and ChatGPT
 
-Download `pm-inbox-skill.zip` from [Releases](https://github.com/fathyshalaby/superpm/releases/latest).
+Download `superpm-skill.zip` from [Releases](https://github.com/fathyshalaby/superpm/releases/latest).
 
 - **Claude:** go to **Customize → Skills** and upload the ZIP.
 - **ChatGPT:** in a workspace with skill uploads, add it from your skills settings.
 
-If your account can't upload skills, paste the contents of [SKILL.md](skills/pm-inbox/SKILL.md) into a chat to try the workflow.
+If your account can't upload skills, paste the contents of [SKILL.md](skills/superpm/SKILL.md) into a chat to try the workflow.
 
 ## Try it
 

@@ -1,10 +1,10 @@
 {
-  "name": "pm-inbox",
-  "displayName": "PM Inbox by Specky",
+  "name": "superpm",
+  "displayName": "SuperPM by Specky",
   "version": "0.2.0",
   "description": "Build a prioritized PM inbox from your connected work apps, review feature requests with cited evidence, and recheck past product decisions.",
   "author": { "name": "Specky" },
-  "homepage": "https://www.specky.space",
+  "homepage": "https://superpm.specky.space",
   "repository": "https://github.com/fathyshalaby/superpm",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png"
