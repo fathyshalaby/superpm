@@ -1,6 +1,15 @@
 # SuperPM by Specky
 
-[superpm.specky.space](https://superpm.specky.space) · A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, issues, and customer notes behind it.
+[superpm.specky.space](https://superpm.specky.space) · Free skills that turn the work apps already connected to your AI assistant into answers with the evidence attached. Ask what needs your attention, whether to build a feature, what could go wrong with a launch, or what to ask a customer, and get an answer that cites the Slack threads, issues, and customer notes behind it.
+
+## What's inside
+
+| Skill | Ask it | You get |
+| --- | --- | --- |
+| **superpm** | "What did I miss this week?" "Should we build this?" | Your product inbox: the decisions waiting on you, what changed, and promises you made, plus evidence-backed decision reviews |
+| **pre-mortem** | "What could go wrong with launching this on Monday?" | The top risks checked against past incidents and complaints, with what to do before launch |
+| **what-shipped** | "What did we ship this week?" | Customer release notes, a team update, and a note to each customer who asked for the change |
+| **call-prep** | "Prep me for my call with Northwind." | Everything that customer has told you, open promises, and good questions to ask; afterwards, a summary of what you learned |
 
 Works in Claude Code, Claude, ChatGPT, Codex, and other assistants that support skills. No account needed.
 
@@ -15,20 +24,22 @@ Run these commands inside Claude Code:
 /plugin install superpm@specky-superpm
 ```
 
-Or install the skill with the Skills CLI for Claude Code, Codex, or another supported editor:
+The plugin installs all four skills. Or install them with the Skills CLI for Claude Code, Codex, or another supported editor:
 
 ```sh
-npx skills add fathyshalaby/superpm --skill superpm
+npx skills add fathyshalaby/superpm
 ```
+
+To install one skill only, add `--skill` with its name, for example `--skill pre-mortem`.
 
 ### Claude and ChatGPT
 
-Download `superpm-skill.zip` from [Releases](https://github.com/fathyshalaby/superpm/releases/latest).
+Download the ZIP for each skill you want from [Releases](https://github.com/fathyshalaby/superpm/releases/latest): `superpm-skill.zip`, `pre-mortem-skill.zip`, `what-shipped-skill.zip`, `call-prep-skill.zip`.
 
-- **Claude:** go to **Customize → Skills** and upload the ZIP.
+- **Claude:** go to **Customize → Skills** and upload each ZIP.
 - **ChatGPT:** in a workspace with skill uploads, add it from your skills settings.
 
-If your account can't upload skills, paste the contents of [SKILL.md](skills/superpm/SKILL.md) into a chat to try the workflow.
+If your account can't upload skills, paste the contents of a skill's `SKILL.md` (for example [the inbox](skills/superpm/SKILL.md)) into a chat to try it.
 
 ## Try it
 
@@ -45,13 +56,19 @@ On a product team:
 - "Northwind says their renewal depends on audit logs. Who else asked, and what would we push back to build it?"
 - "Why did we decide to wait on single sign-on last quarter? Find the original decision and check whether anything has changed."
 
+Before and after a launch, and around customer calls:
+
+- "We're raising prices on Monday. Run a pre-mortem."
+- "What did we ship in November? Draft the customer update and a note to everyone who asked."
+- "I'm interviewing three users about onboarding this week. Give me questions for each based on what they've told us."
+
 ## Keep decisions in Specky
 
-The inbox and decision review work without Specky. A chat forgets between conversations, though. To keep an approved decision, its evidence, and when to revisit it, [connect your Specky workspace](https://www.specky.space/for-agents/providers), then return to the chat to save the record. Nothing is saved without your approval, and writes follow your Specky plan and workspace permissions.
+Every skill works without Specky. A chat forgets between conversations, though. To keep an approved decision, its evidence, and when to revisit it, [connect your Specky workspace](https://www.specky.space/for-agents/providers), then return to the chat to save the record. Nothing is saved without your approval, and writes follow your Specky plan and workspace permissions.
 
 ## Data handling
 
-The skill uses the work-app access you have already authorized in your assistant, plus any notes you give it. Evidence may include work contact names and messages. The skill has no data store or background process of its own. If you connect Specky and approve a save, only the content you chose goes to your Specky workspace, under [Specky's privacy policy](https://www.specky.space/privacy). The skill keeps evidence and customer data out of setup links.
+The skills use the work-app access you have already authorized in your assistant, plus any notes you give it. Evidence may include work contact names and messages. They never send or publish anything for you. The skills have no data store or background process of its own. If you connect Specky and approve a save, only the content you chose goes to your Specky workspace, under [Specky's privacy policy](https://www.specky.space/privacy). They keep evidence and customer data out of setup links.
 
 ## License
 
