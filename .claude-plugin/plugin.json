@@ -1,7 +1,7 @@
 {
   "name": "superpm",
   "displayName": "SuperPM by Specky",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Build a prioritized PM inbox from your connected work apps, review feature requests with cited evidence, and recheck past product decisions.",
   "author": { "name": "Specky" },
   "homepage": "https://superpm.specky.space",

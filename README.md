@@ -1,6 +1,6 @@
 # SuperPM by Specky
 
-[superpm.specky.space](https://superpm.specky.space) · A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, tickets, and customer notes behind it.
+[superpm.specky.space](https://superpm.specky.space) · A free skill that turns the work apps already connected to your AI assistant into a prioritized product inbox, with the evidence attached. Ask what needs your attention, whether to build a feature, or why the team made a past call, and get an answer that cites the Slack threads, issues, and customer notes behind it.
 
 Works in Claude Code, Claude, ChatGPT, Codex, and other assistants that support skills. No account needed.
 
@@ -32,9 +32,17 @@ If your account can't upload skills, paste the contents of [SKILL.md](skills/sup
 
 ## Try it
 
-- "What needs my attention before today's billing launch review?"
-- "Should we build bulk CSV export this quarter? Count distinct customer accounts, check our current commitments, and show me what would change your recommendation."
-- "Why did we defer bulk export last quarter? Find the original decision and show me what has changed."
+Running a product on your own:
+
+- "What did I miss this week?"
+- "Three customers asked for a Notion import. Should I build it? Check who asked, whether they still pay, and what would change your answer."
+- "Did I promise anyone anything I haven't delivered yet?"
+
+On a product team:
+
+- "What needs me before Thursday's planning meeting?"
+- "Northwind says their renewal depends on audit logs. Who else asked, and what would we push back to build it?"
+- "Why did we decide to wait on single sign-on last quarter? Find the original decision and check whether anything has changed."
 
 ## Keep decisions in Specky
 
