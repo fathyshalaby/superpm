@@ -1,9 +1,11 @@
 {
   "name": "superpm",
   "displayName": "SuperPM by Specky",
-  "version": "0.2.1",
-  "description": "Build a prioritized PM inbox from your connected work apps, review feature requests with cited evidence, and recheck past product decisions.",
-  "author": { "name": "Specky" },
+  "version": "0.3.0",
+  "description": "Your product inbox, pre-mortems, release updates and customer call prep, built from the apps you already connected, with the evidence attached.",
+  "author": {
+    "name": "Specky"
+  },
   "homepage": "https://superpm.specky.space",
   "repository": "https://github.com/fathyshalaby/superpm",
   "license": "MIT",
