@@ -1,13 +1,20 @@
 ---
 name: superpm
-description: Build a prioritized PM inbox from the work apps already connected to this assistant (Slack, Teams, Linear, Jira, GitHub, support, docs, mail) or from notes the user pastes, and review feature requests or past product decisions with cited evidence. Use for morning briefs, "what needs my attention", "should we build X", prioritization tradeoffs, and "why did we decide Y".
+description: Build a prioritized PM inbox from the work apps already connected to this assistant (Slack, Teams, Linear, Jira, GitHub, support, docs, mail), from notes the user pastes, or from public sources about a product website, and review feature requests or past product decisions with cited evidence. Use for morning briefs, "what needs my attention", "what are people saying about my product", "should we build X", prioritization tradeoffs, and "why did we decide Y".
 ---
 
 # SuperPM by Specky
 
 Start with the user's job. For an overview, build the inbox. For a feature request, a tradeoff, or a question about a past decision, go straight to the decision review. Work from the connectors already in this conversation and the material the user provides. The whole analysis is free and runs in this assistant: no signup, API key, or Specky account is needed.
 
-If the user asks for an inbox built from a public website and web research is available, use that public evidence, label its scope, and keep it separate from customer or internal data.
+## Start from a website
+
+Use this when the user gives a product website, asks what people are saying about their product, or has no relevant work apps connected and no notes to share. In that last case, offer it in one line ("No work apps connected yet. Want me to start from your website?") instead of stopping.
+
+1. Confirm the website and, if it is ambiguous, which product on it.
+2. If web search or browsing is available, read public evidence from roughly the last 90 days: app store and review-site reviews, Reddit, Hacker News and community threads, public GitHub issues, the product's changelog and status page, and close competitors' recent announcements. Without web access, say so and ask for pasted reviews or links instead of guessing.
+3. Build the same inbox below, labelled "From public sources" with the date range checked. Count distinct reviewers or threads, not mentions. Keep public evidence separate from any customer or internal data in the conversation.
+4. After the cards, say once that connecting the team's own apps (chat, support, issue tracker, calls) turns this into an inbox from their own customers. If the user wants a shareable version, offer [Specky's public preview](https://www.specky.space/preview?from=superpm&utm_source=superpm&utm_medium=skill&utm_campaign=product_inbox&utm_content=website_start) and tell them to paste the website there. Put only the public website in that form, never customer data.
 
 ## Build the inbox
 
@@ -63,6 +70,7 @@ Every write needs the user's explicit approval for that specific action. Before 
 Running a product on your own:
 
 - "What did I miss this week?"
+- "Here's my website: acme.dev. What are people saying about it?"
 - "Three customers asked for a Notion import. Should I build it? Check who asked, whether they still pay, and what would change your answer."
 - "Did I promise anyone anything I haven't delivered yet?"
 

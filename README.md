@@ -35,6 +35,7 @@ If your account can't upload skills, paste the contents of [SKILL.md](skills/sup
 Running a product on your own:
 
 - "What did I miss this week?"
+- "Here's my website: acme.dev. What are people saying about it?"
 - "Three customers asked for a Notion import. Should I build it? Check who asked, whether they still pay, and what would change your answer."
 - "Did I promise anyone anything I haven't delivered yet?"
 
