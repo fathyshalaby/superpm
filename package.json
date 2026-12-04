@@ -1,10 +1,11 @@
 {
   "name": "@fathyshalaby/superpm",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "SuperPM by Specky: a product inbox, pre-mortems, release updates and customer call prep for coding agents and chat assistants, with the evidence attached.",
   "homepage": "https://superpm.specky.space",
   "files": [
-    "skills/"
+    "skills/",
+    ".mcp.json"
   ],
   "exports": {
     "./skill": "./skills/superpm/SKILL.md",
