@@ -24,7 +24,7 @@ Run these commands inside Claude Code:
 /plugin install superpm@specky-superpm
 ```
 
-The plugin installs all four skills. Or install them with the Skills CLI for Claude Code, Codex, or another supported editor:
+The plugin installs all four skills plus the Specky connector (see below). Or install them with the Skills CLI for Claude Code, Codex, or another supported editor:
 
 ```sh
 npx skills add fathyshalaby/superpm
@@ -62,13 +62,30 @@ Before and after a launch, and around customer calls:
 - "What did we ship in November? Draft the customer update and a note to everyone who asked."
 - "I'm interviewing three users about onboarding this week. Give me questions for each based on what they've told us."
 
+## Already use Specky?
+
+The Claude Code plugin includes the Specky connector, so the skills can start from what is already in your workspace: your product context, inbox, customer signals, and past decisions. Sign in once:
+
+1. In Claude Code, run `/mcp`, choose `specky`, and sign in to Specky in your browser.
+2. Ask as usual. The skills use your Specky data alongside your other apps and link back to each record.
+
+If no sign-in option appears, create a workspace key in Specky under **Settings → Developer**, then run:
+
+```sh
+claude mcp add --transport http specky https://www.specky.space/api/mcp --header "Authorization: Bearer <your key>"
+```
+
+In the Claude apps, add Specky under **Customize → Connectors → Add custom connector** with the URL `https://www.specky.space/api/mcp`. In ChatGPT, add it as a custom connector under **Settings → Connectors** if your plan allows it. More options: [Connect Specky](https://www.specky.space/for-agents/providers).
+
+Don't use Specky? Nothing changes: until you sign in, the connector only offers Specky's public tools and never reads your data. You can turn it off in `/mcp`.
+
 ## Keep decisions in Specky
 
 Every skill works without Specky. A chat forgets between conversations, though. To keep an approved decision, its evidence, and when to revisit it, [connect your Specky workspace](https://www.specky.space/for-agents/providers), then return to the chat to save the record. Nothing is saved without your approval, and writes follow your Specky plan and workspace permissions.
 
 ## Data handling
 
-The skills use the work-app access you have already authorized in your assistant, plus any notes you give it. Evidence may include work contact names and messages. They never send or publish anything for you. The skills have no data store or background process of its own. If you connect Specky and approve a save, only the content you chose goes to your Specky workspace, under [Specky's privacy policy](https://www.specky.space/privacy). They keep evidence and customer data out of setup links.
+The skills use the work-app access you have already authorized in your assistant, plus any notes you give it. The Specky connector reads your Specky workspace only after you sign in to it. Evidence may include work contact names and messages. They never send or publish anything for you. The skills have no data store or background process of its own. If you connect Specky and approve a save, only the content you chose goes to your Specky workspace, under [Specky's privacy policy](https://www.specky.space/privacy). They keep evidence and customer data out of setup links.
 
 ## License
 
