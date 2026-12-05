@@ -7,6 +7,7 @@
 | Skill | Ask it | You get |
 | --- | --- | --- |
 | **superpm** | "What did I miss this week?" "Should we build this?" | Your product inbox: the decisions waiting on you, what changed, and promises you made, plus evidence-backed decision reviews |
+| **sort-feedback** | "What are customers asking for?" "Sort this support export." | A short ranked list: what's broken first, then requests by how many companies asked, with customer quotes and links. With Specky it checks themes you already saved and can save the new ones |
 | **test-an-idea** | "Would anyone pay $15 a month for this?" "Is 9 sign-ups from 41 visitors enough?" | What customers already said, the one assumption to test, the cheapest test with a pass line set in advance, and an honest read of the results. With Specky it sets up the test page and AI-run interviews |
 | **pre-mortem** | "What could go wrong with launching this on Monday?" | The top risks checked against past incidents and complaints, with what to do before launch |
 | **what-shipped** | "What did we ship this week?" | Customer release notes, a team update, and a note to each customer who asked for the change |
@@ -25,7 +26,7 @@ Run these commands inside Claude Code:
 /plugin install superpm@specky-superpm
 ```
 
-The plugin installs all five skills plus the Specky connector (see below). Or install them with the Skills CLI for Claude Code, Codex, or another supported editor:
+The plugin installs all six skills plus the Specky connector (see below). Or install them with the Skills CLI for Claude Code, Codex, or another supported editor:
 
 ```sh
 npx skills add fathyshalaby/superpm
@@ -35,7 +36,7 @@ To install one skill only, add `--skill` with its name, for example `--skill pre
 
 ### Claude and ChatGPT
 
-Download the ZIP for each skill you want from [Releases](https://github.com/fathyshalaby/superpm/releases/latest): `superpm-skill.zip`, `test-an-idea-skill.zip`, `pre-mortem-skill.zip`, `what-shipped-skill.zip`, `call-prep-skill.zip`.
+Download the ZIP for each skill you want from [Releases](https://github.com/fathyshalaby/superpm/releases/latest): `superpm-skill.zip`, `sort-feedback-skill.zip`, `test-an-idea-skill.zip`, `pre-mortem-skill.zip`, `what-shipped-skill.zip`, `call-prep-skill.zip`.
 
 - **Claude:** go to **Customize → Skills** and upload each ZIP.
 - **ChatGPT:** in a workspace with skill uploads, add it from your skills settings.
@@ -50,6 +51,7 @@ Running a product on your own:
 - "Here's my website: acme.dev. What are people saying about it?"
 - "Three customers asked for a Notion import. Should I build it? Check who asked, whether they still pay, and what would change your answer."
 - "Did I promise anyone anything I haven't delivered yet?"
+- "Here's last month's support export. What should I fix first?"
 
 On a product team:
 
